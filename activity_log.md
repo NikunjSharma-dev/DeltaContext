@@ -8,3 +8,4 @@
 - `2025-03-29 13:35:00 +0530` — update todo checklist
 - `2025-03-31 12:12:53 +0530` — tune bm25 chunk ranking weights
 - `2025-03-31 12:31:41 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-03-31 12:43:24 +0530` — simplify config handling
