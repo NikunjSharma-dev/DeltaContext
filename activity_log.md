@@ -10,3 +10,4 @@
 - `2025-03-31 12:31:41 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-03-31 12:43:24 +0530` — simplify config handling
 - `2025-03-31 13:41:37 +0530` — update todo checklist
+- `2025-03-31 14:54:03 +0530` — wip: parser adjustments
