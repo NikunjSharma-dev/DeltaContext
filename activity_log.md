@@ -12,3 +12,4 @@
 - `2025-03-31 13:41:37 +0530` — update todo checklist
 - `2025-03-31 14:54:03 +0530` — wip: parser adjustments
 - `2025-03-31 15:29:07 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-03-31 16:50:22 +0530` — add benchmark notes
