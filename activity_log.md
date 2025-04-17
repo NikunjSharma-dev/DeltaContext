@@ -22,3 +22,4 @@
 - `2025-04-17 15:49:11 +0530` — tighten sandboxed pandas timeout
 - `2025-04-17 16:44:22 +0530` — minor cleanup
 - `2025-04-17 17:30:10 +0530` — simplify config handling
+- `2025-04-17 18:12:16 +0530` — fix edge case
