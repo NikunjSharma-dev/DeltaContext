@@ -27,3 +27,4 @@
 - `2025-04-17 20:07:44 +0530` — tighten validation checks
 - `2025-04-18 11:32:21 +0530` — refactor helper logic
 - `2025-04-18 12:23:13 +0530` — add libcst ast fallback check
+- `2025-04-18 13:51:47 +0530` — tune bm25 chunk ranking weights
