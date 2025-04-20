@@ -30,3 +30,4 @@
 - `2025-04-18 13:51:47 +0530` — tune bm25 chunk ranking weights
 - `2025-04-20 15:05:02 +0530` — wip: parser adjustments
 - `2025-04-20 15:18:49 +0530` — minor cleanup
+- `2025-04-20 15:47:26 +0530` — improve error messages
