@@ -28,3 +28,4 @@
 - `2025-04-18 11:32:21 +0530` — refactor helper logic
 - `2025-04-18 12:23:13 +0530` — add libcst ast fallback check
 - `2025-04-18 13:51:47 +0530` — tune bm25 chunk ranking weights
+- `2025-04-20 15:05:02 +0530` — wip: parser adjustments
