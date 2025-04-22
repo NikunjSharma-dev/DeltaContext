@@ -37,3 +37,4 @@
 - `2025-04-22 18:52:26 +0530` — simplify config handling
 - `2025-04-22 19:39:37 +0530` — tighten sandboxed pandas timeout
 - `2025-04-22 20:54:40 +0530` — add benchmark notes
+- `2025-04-22 21:08:36 +0530` — update notes
