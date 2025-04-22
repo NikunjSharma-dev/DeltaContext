@@ -35,3 +35,4 @@
 - `2025-04-22 18:02:39 +0530` — update mcp tool schema notes
 - `2025-04-22 18:46:05 +0530` — add libcst ast fallback check
 - `2025-04-22 18:52:26 +0530` — simplify config handling
+- `2025-04-22 19:39:37 +0530` — tighten sandboxed pandas timeout
