@@ -32,3 +32,4 @@
 - `2025-04-20 15:18:49 +0530` — minor cleanup
 - `2025-04-20 15:47:26 +0530` — improve error messages
 - `2025-04-20 16:38:10 +0530` — handle xxhash64 delta edge case
+- `2025-04-22 18:02:39 +0530` — update mcp tool schema notes
