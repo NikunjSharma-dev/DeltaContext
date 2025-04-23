@@ -42,3 +42,4 @@
 - `2025-04-23 12:53:59 +0530` — update mcp tool schema notes
 - `2025-04-23 13:36:52 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-04-23 14:39:12 +0530` — tighten validation checks
+- `2025-04-23 15:53:48 +0530` — update mcp tool schema notes
