@@ -45,3 +45,4 @@
 - `2025-04-23 15:53:48 +0530` — update mcp tool schema notes
 - `2025-04-23 16:46:39 +0530` — update notes
 - `2025-04-23 18:00:59 +0530` — refine watchdog debounce interval
+- `2025-04-25 09:59:32 +0530` — reduce sqlite fts5 reindex overhead
