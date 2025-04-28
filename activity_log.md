@@ -50,3 +50,4 @@
 - `2025-04-25 12:08:35 +0530` — refine watchdog debounce interval
 - `2025-04-25 13:13:13 +0530` — add libcst ast fallback check
 - `2025-04-27 18:44:49 +0530` — update mcp tool schema notes
+- `2025-04-28 14:23:38 +0530` — adjust logging output
