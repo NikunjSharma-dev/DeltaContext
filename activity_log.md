@@ -53,3 +53,4 @@
 - `2025-04-28 14:23:38 +0530` — adjust logging output
 - `2025-04-28 15:39:28 +0530` — fix edge case
 - `2025-04-28 16:38:46 +0530` — improve error messages
+- `2025-04-29 16:06:42 +0530` — tighten sandboxed pandas timeout
