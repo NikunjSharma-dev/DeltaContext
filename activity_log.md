@@ -57,3 +57,4 @@
 - `2025-04-29 16:14:47 +0530` — simplify config handling
 - `2025-04-29 17:27:03 +0530` — update mcp tool schema notes
 - `2025-04-29 17:48:58 +0530` — polish documentation notes
+- `2025-04-29 18:07:26 +0530` — reduce sqlite fts5 reindex overhead
