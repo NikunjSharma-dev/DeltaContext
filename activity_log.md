@@ -56,3 +56,4 @@
 - `2025-04-29 16:06:42 +0530` — tighten sandboxed pandas timeout
 - `2025-04-29 16:14:47 +0530` — simplify config handling
 - `2025-04-29 17:27:03 +0530` — update mcp tool schema notes
+- `2025-04-29 17:48:58 +0530` — polish documentation notes
