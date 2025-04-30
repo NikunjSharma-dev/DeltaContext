@@ -60,3 +60,4 @@
 - `2025-04-29 18:07:26 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-04-29 19:08:38 +0530` — polish documentation notes
 - `2025-04-30 13:14:16 +0530` — update mcp tool schema notes
+- `2025-04-30 14:06:08 +0530` — wip: parser adjustments
