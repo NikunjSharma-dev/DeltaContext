@@ -63,3 +63,4 @@
 - `2025-04-30 14:06:08 +0530` — wip: parser adjustments
 - `2025-04-30 14:48:56 +0530` — update mcp tool schema notes
 - `2025-05-01 11:07:33 +0530` — tune bm25 chunk ranking weights
+- `2025-05-01 11:29:36 +0530` — update notes
