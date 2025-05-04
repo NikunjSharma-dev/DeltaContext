@@ -68,3 +68,4 @@
 - `2025-05-01 14:29:53 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-05-01 15:46:49 +0530` — adjust logging output
 - `2025-05-02 19:15:50 +0530` — tighten validation checks
+- `2025-05-04 14:46:51 +0530` — polish documentation notes
