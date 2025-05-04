@@ -70,3 +70,4 @@
 - `2025-05-02 19:15:50 +0530` — tighten validation checks
 - `2025-05-04 14:46:51 +0530` — polish documentation notes
 - `2025-05-04 15:00:56 +0530` — refactor helper logic
+- `2025-05-04 15:58:06 +0530` — add libcst ast fallback check
