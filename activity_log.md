@@ -73,3 +73,4 @@
 - `2025-05-04 15:58:06 +0530` — add libcst ast fallback check
 - `2025-05-05 15:39:34 +0530` — reorganize module structure
 - `2025-05-05 16:45:03 +0530` — misc updates
+- `2025-05-05 17:11:36 +0530` — tune bm25 chunk ranking weights
