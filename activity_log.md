@@ -74,3 +74,4 @@
 - `2025-05-05 15:39:34 +0530` — reorganize module structure
 - `2025-05-05 16:45:03 +0530` — misc updates
 - `2025-05-05 17:11:36 +0530` — tune bm25 chunk ranking weights
+- `2025-05-05 17:48:30 +0530` — update todo checklist
