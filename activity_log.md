@@ -78,3 +78,4 @@
 - `2025-05-08 17:30:20 +0530` — improve error messages
 - `2025-05-08 18:39:10 +0530` — fix edge case
 - `2025-05-08 19:33:34 +0530` — minor cleanup
+- `2025-05-08 20:05:57 +0530` — tighten validation checks
