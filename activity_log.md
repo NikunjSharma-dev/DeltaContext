@@ -81,3 +81,4 @@
 - `2025-05-08 20:05:57 +0530` — tighten validation checks
 - `2025-05-12 13:52:00 +0530` — tune bm25 chunk ranking weights
 - `2025-05-12 14:12:48 +0530` — improve error messages
+- `2025-05-14 11:53:45 +0530` — misc updates
