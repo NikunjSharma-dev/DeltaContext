@@ -86,3 +86,4 @@
 - `2025-05-15 18:41:12 +0530` — polish documentation notes
 - `2025-05-15 18:53:36 +0530` — tighten validation checks
 - `2025-05-15 20:14:36 +0530` — wip: parser adjustments
+- `2025-05-15 20:49:50 +0530` — improve error messages
