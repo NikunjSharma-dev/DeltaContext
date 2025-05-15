@@ -83,3 +83,4 @@
 - `2025-05-12 14:12:48 +0530` — improve error messages
 - `2025-05-14 11:53:45 +0530` — misc updates
 - `2025-05-14 12:29:29 +0530` — refine watchdog debounce interval
+- `2025-05-15 18:41:12 +0530` — polish documentation notes
