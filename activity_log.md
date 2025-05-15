@@ -84,3 +84,4 @@
 - `2025-05-14 11:53:45 +0530` — misc updates
 - `2025-05-14 12:29:29 +0530` — refine watchdog debounce interval
 - `2025-05-15 18:41:12 +0530` — polish documentation notes
+- `2025-05-15 18:53:36 +0530` — tighten validation checks
