@@ -90,3 +90,4 @@
 - `2025-05-19 12:45:14 +0530` — tighten sandboxed pandas timeout
 - `2025-05-19 14:08:29 +0530` — simplify config handling
 - `2025-05-19 14:29:32 +0530` — wip: parser adjustments
+- `2025-05-19 15:49:21 +0530` — reduce sqlite fts5 reindex overhead
