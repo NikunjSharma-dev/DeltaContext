@@ -88,3 +88,4 @@
 - `2025-05-15 20:14:36 +0530` — wip: parser adjustments
 - `2025-05-15 20:49:50 +0530` — improve error messages
 - `2025-05-19 12:45:14 +0530` — tighten sandboxed pandas timeout
+- `2025-05-19 14:08:29 +0530` — simplify config handling
