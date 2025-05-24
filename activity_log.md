@@ -94,3 +94,4 @@
 - `2025-05-19 16:19:49 +0530` — handle xxhash64 delta edge case
 - `2025-05-19 17:30:37 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-05-21 13:12:46 +0530` — handle xxhash64 delta edge case
+- `2025-05-24 12:22:41 +0530` — refactor helper logic
