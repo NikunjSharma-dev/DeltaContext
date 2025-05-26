@@ -99,3 +99,4 @@
 - `2025-05-26 15:16:18 +0530` — add libcst ast fallback check
 - `2025-05-26 15:52:57 +0530` — polish documentation notes
 - `2025-05-26 16:17:43 +0530` — tighten validation checks
+- `2025-05-26 17:45:01 +0530` — tighten sandboxed pandas timeout
