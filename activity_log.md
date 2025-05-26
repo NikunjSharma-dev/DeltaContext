@@ -97,3 +97,4 @@
 - `2025-05-24 12:22:41 +0530` — refactor helper logic
 - `2025-05-26 13:48:12 +0530` — tighten sandboxed pandas timeout
 - `2025-05-26 15:16:18 +0530` — add libcst ast fallback check
+- `2025-05-26 15:52:57 +0530` — polish documentation notes
