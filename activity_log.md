@@ -104,3 +104,4 @@
 - `2025-05-26 19:34:21 +0530` — tighten sandboxed pandas timeout
 - `2025-05-26 20:04:28 +0530` — wip: parser adjustments
 - `2025-05-31 10:59:46 +0530` — add libcst ast fallback check
+- `2025-05-31 11:17:57 +0530` — refine watchdog debounce interval
