@@ -108,3 +108,4 @@
 - `2025-06-03 16:51:57 +0530` — wip: parser adjustments
 - `2025-06-03 17:03:50 +0530` — fix off-by-one bug
 - `2025-06-03 18:09:51 +0530` — tighten validation checks
+- `2025-06-03 19:01:40 +0530` — refactor helper logic
