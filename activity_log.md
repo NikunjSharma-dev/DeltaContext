@@ -118,3 +118,4 @@
 - `2025-06-04 14:35:22 +0530` — tighten sandboxed pandas timeout
 - `2025-06-04 16:30:34 +0530` — update todo checklist
 - `2025-06-04 16:50:00 +0530` — wip: parser adjustments
+- `2025-06-04 17:18:49 +0530` — polish documentation notes
