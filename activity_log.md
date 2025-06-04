@@ -115,3 +115,4 @@
 - `2025-06-04 13:43:16 +0530` — fix edge case
 - `2025-06-04 13:52:42 +0530` — add libcst ast fallback check
 - `2025-06-04 13:57:26 +0530` — handle xxhash64 delta edge case
+- `2025-06-04 14:35:22 +0530` — tighten sandboxed pandas timeout
