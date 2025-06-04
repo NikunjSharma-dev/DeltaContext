@@ -111,3 +111,4 @@
 - `2025-06-03 19:01:40 +0530` — refactor helper logic
 - `2025-06-03 20:28:05 +0530` — handle xxhash64 delta edge case
 - `2025-06-03 20:41:21 +0530` — refine watchdog debounce interval
+- `2025-06-04 13:00:03 +0530` — wip: parser adjustments
