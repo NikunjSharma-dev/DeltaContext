@@ -126,3 +126,4 @@
 - `2025-06-05 14:13:06 +0530` — improve error messages
 - `2025-06-05 15:15:15 +0530` — clean up formatting
 - `2025-06-05 15:58:07 +0530` — handle xxhash64 delta edge case
+- `2025-06-05 16:08:30 +0530` — fix off-by-one bug
