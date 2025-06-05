@@ -119,3 +119,4 @@
 - `2025-06-04 16:30:34 +0530` — update todo checklist
 - `2025-06-04 16:50:00 +0530` — wip: parser adjustments
 - `2025-06-04 17:18:49 +0530` — polish documentation notes
+- `2025-06-05 12:05:15 +0530` — handle xxhash64 delta edge case
