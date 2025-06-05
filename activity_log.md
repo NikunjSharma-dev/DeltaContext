@@ -123,3 +123,4 @@
 - `2025-06-05 12:55:31 +0530` — add libcst ast fallback check
 - `2025-06-05 13:01:46 +0530` — fix edge case
 - `2025-06-05 13:37:16 +0530` — reorganize module structure
+- `2025-06-05 14:13:06 +0530` — improve error messages
