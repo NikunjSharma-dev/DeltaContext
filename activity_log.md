@@ -128,3 +128,4 @@
 - `2025-06-05 15:58:07 +0530` — handle xxhash64 delta edge case
 - `2025-06-05 16:08:30 +0530` — fix off-by-one bug
 - `2025-06-05 17:29:37 +0530` — adjust logging output
+- `2025-06-05 18:49:14 +0530` — tune bm25 chunk ranking weights
