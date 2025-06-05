@@ -125,3 +125,4 @@
 - `2025-06-05 13:37:16 +0530` — reorganize module structure
 - `2025-06-05 14:13:06 +0530` — improve error messages
 - `2025-06-05 15:15:15 +0530` — clean up formatting
+- `2025-06-05 15:58:07 +0530` — handle xxhash64 delta edge case
