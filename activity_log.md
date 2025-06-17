@@ -131,3 +131,4 @@
 - `2025-06-05 18:49:14 +0530` — tune bm25 chunk ranking weights
 - `2025-06-05 19:30:17 +0530` — reorganize module structure
 - `2025-06-05 20:55:27 +0530` — refine watchdog debounce interval
+- `2025-06-17 13:41:19 +0530` — wip: parser adjustments
