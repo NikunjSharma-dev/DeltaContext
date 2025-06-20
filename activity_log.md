@@ -134,3 +134,4 @@
 - `2025-06-17 13:41:19 +0530` — wip: parser adjustments
 - `2025-06-17 16:44:06 +0530` — refine watchdog debounce interval
 - `2025-06-18 17:02:01 +0530` — tighten sandboxed pandas timeout
+- `2025-06-20 11:00:38 +0530` — update mcp tool schema notes
