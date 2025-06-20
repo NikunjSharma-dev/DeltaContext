@@ -139,3 +139,4 @@
 - `2025-06-20 12:11:46 +0530` — add libcst ast fallback check
 - `2025-06-20 12:58:40 +0530` — fix edge case
 - `2025-06-20 13:04:52 +0530` — wip: parser adjustments
+- `2025-06-20 13:25:00 +0530` — improve error messages
