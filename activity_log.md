@@ -140,3 +140,4 @@
 - `2025-06-20 12:58:40 +0530` — fix edge case
 - `2025-06-20 13:04:52 +0530` — wip: parser adjustments
 - `2025-06-20 13:25:00 +0530` — improve error messages
+- `2025-07-04 14:26:12 +0530` — reduce sqlite fts5 reindex overhead
