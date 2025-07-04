@@ -143,3 +143,4 @@
 - `2025-07-04 14:26:12 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-04 15:08:47 +0530` — handle xxhash64 delta edge case
 - `2025-07-04 16:19:03 +0530` — update notes
+- `2025-07-04 16:44:40 +0530` — update todo checklist
