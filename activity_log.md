@@ -145,3 +145,4 @@
 - `2025-07-04 16:19:03 +0530` — update notes
 - `2025-07-04 16:44:40 +0530` — update todo checklist
 - `2025-07-10 14:20:57 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-07-10 14:58:11 +0530` — adjust logging output
