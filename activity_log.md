@@ -150,3 +150,4 @@
 - `2025-07-10 17:29:47 +0530` — fix edge case
 - `2025-07-10 18:40:47 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-10 19:34:18 +0530` — tune bm25 chunk ranking weights
+- `2025-07-10 20:07:55 +0530` — tighten sandboxed pandas timeout
