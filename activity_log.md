@@ -147,3 +147,4 @@
 - `2025-07-10 14:20:57 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-10 14:58:11 +0530` — adjust logging output
 - `2025-07-10 16:00:53 +0530` — wip: parser adjustments
+- `2025-07-10 17:29:47 +0530` — fix edge case
