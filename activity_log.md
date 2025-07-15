@@ -157,3 +157,4 @@
 - `2025-07-14 15:36:50 +0530` — polish documentation notes
 - `2025-07-15 11:27:35 +0530` — add libcst ast fallback check
 - `2025-07-15 11:50:52 +0530` — improve error messages
+- `2025-07-15 12:49:54 +0530` — update notes
