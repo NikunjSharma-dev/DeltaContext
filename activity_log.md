@@ -163,3 +163,4 @@
 - `2025-07-15 14:47:59 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-15 15:02:42 +0530` — fix edge case
 - `2025-07-17 12:17:56 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-07-17 14:54:09 +0530` — tighten sandboxed pandas timeout
