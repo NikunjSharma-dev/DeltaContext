@@ -167,3 +167,4 @@
 - `2025-07-17 18:04:55 +0530` — update notes
 - `2025-07-18 12:15:58 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-18 13:39:56 +0530` — tighten sandboxed pandas timeout
+- `2025-07-18 13:59:32 +0530` — polish documentation notes
