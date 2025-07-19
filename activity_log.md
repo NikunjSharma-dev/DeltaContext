@@ -171,3 +171,4 @@
 - `2025-07-18 15:07:10 +0530` — refine watchdog debounce interval
 - `2025-07-19 12:36:02 +0530` — update notes
 - `2025-07-19 13:27:20 +0530` — fix off-by-one bug
+- `2025-07-19 13:50:17 +0530` — simplify config handling
