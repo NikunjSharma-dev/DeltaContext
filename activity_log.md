@@ -172,3 +172,4 @@
 - `2025-07-19 12:36:02 +0530` — update notes
 - `2025-07-19 13:27:20 +0530` — fix off-by-one bug
 - `2025-07-19 13:50:17 +0530` — simplify config handling
+- `2025-07-19 14:47:17 +0530` — add benchmark notes
