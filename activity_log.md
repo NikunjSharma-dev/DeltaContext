@@ -176,3 +176,4 @@
 - `2025-07-19 15:11:16 +0530` — tighten sandboxed pandas timeout
 - `2025-07-24 11:07:12 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-24 12:34:33 +0530` — wip: parser adjustments
+- `2025-07-24 13:13:55 +0530` — update todo checklist
