@@ -174,3 +174,4 @@
 - `2025-07-19 13:50:17 +0530` — simplify config handling
 - `2025-07-19 14:47:17 +0530` — add benchmark notes
 - `2025-07-19 15:11:16 +0530` — tighten sandboxed pandas timeout
+- `2025-07-24 11:07:12 +0530` — reduce sqlite fts5 reindex overhead
