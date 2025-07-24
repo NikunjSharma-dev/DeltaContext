@@ -177,3 +177,4 @@
 - `2025-07-24 11:07:12 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-24 12:34:33 +0530` — wip: parser adjustments
 - `2025-07-24 13:13:55 +0530` — update todo checklist
+- `2025-07-24 13:18:42 +0530` — wip: parser adjustments
