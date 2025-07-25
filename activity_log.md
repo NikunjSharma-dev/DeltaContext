@@ -186,3 +186,4 @@
 - `2025-07-25 14:57:36 +0530` — refine watchdog debounce interval
 - `2025-07-25 15:18:57 +0530` — improve error messages
 - `2025-07-25 16:18:10 +0530` — refactor helper logic
+- `2025-07-25 16:49:22 +0530` — reduce sqlite fts5 reindex overhead
