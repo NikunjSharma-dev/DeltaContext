@@ -185,3 +185,4 @@
 - `2025-07-24 17:20:27 +0530` — update todo checklist
 - `2025-07-25 14:57:36 +0530` — refine watchdog debounce interval
 - `2025-07-25 15:18:57 +0530` — improve error messages
+- `2025-07-25 16:18:10 +0530` — refactor helper logic
