@@ -188,3 +188,4 @@
 - `2025-07-25 16:18:10 +0530` — refactor helper logic
 - `2025-07-25 16:49:22 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-07-25 16:54:28 +0530` — update notes
+- `2025-07-25 18:13:01 +0530` — add libcst ast fallback check
