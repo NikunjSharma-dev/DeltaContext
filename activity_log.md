@@ -196,3 +196,4 @@
 - `2025-07-27 15:03:16 +0530` — clean up formatting
 - `2025-07-27 15:53:33 +0530` — refine watchdog debounce interval
 - `2025-07-27 16:15:08 +0530` — update mcp tool schema notes
+- `2025-07-27 16:58:08 +0530` — handle xxhash64 delta edge case
