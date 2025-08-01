@@ -201,3 +201,4 @@
 - `2025-08-01 16:10:21 +0530` — update mcp tool schema notes
 - `2025-08-01 16:44:23 +0530` — add libcst ast fallback check
 - `2025-08-01 17:12:57 +0530` — minor cleanup
+- `2025-08-01 18:24:52 +0530` — add libcst ast fallback check
