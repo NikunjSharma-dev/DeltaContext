@@ -203,3 +203,4 @@
 - `2025-08-01 17:12:57 +0530` — minor cleanup
 - `2025-08-01 18:24:52 +0530` — add libcst ast fallback check
 - `2025-08-01 19:24:18 +0530` — fix off-by-one bug
+- `2025-08-01 20:52:00 +0530` — tune bm25 chunk ranking weights
