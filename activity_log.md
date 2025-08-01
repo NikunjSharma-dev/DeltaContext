@@ -198,3 +198,4 @@
 - `2025-07-27 16:15:08 +0530` — update mcp tool schema notes
 - `2025-07-27 16:58:08 +0530` — handle xxhash64 delta edge case
 - `2025-07-31 13:28:03 +0530` — minor cleanup
+- `2025-08-01 16:10:21 +0530` — update mcp tool schema notes
