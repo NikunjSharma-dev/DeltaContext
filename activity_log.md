@@ -205,3 +205,4 @@
 - `2025-08-01 19:24:18 +0530` — fix off-by-one bug
 - `2025-08-01 20:52:00 +0530` — tune bm25 chunk ranking weights
 - `2025-08-02 12:57:01 +0530` — update mcp tool schema notes
+- `2025-08-02 13:41:48 +0530` — update todo checklist
