@@ -212,3 +212,4 @@
 - `2025-08-05 14:59:57 +0530` — reorganize module structure
 - `2025-08-06 16:54:51 +0530` — refine watchdog debounce interval
 - `2025-08-06 18:24:55 +0530` — handle xxhash64 delta edge case
+- `2025-08-15 14:59:17 +0530` — tune bm25 chunk ranking weights
