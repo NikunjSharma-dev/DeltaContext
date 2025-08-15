@@ -214,3 +214,4 @@
 - `2025-08-06 18:24:55 +0530` — handle xxhash64 delta edge case
 - `2025-08-15 14:59:17 +0530` — tune bm25 chunk ranking weights
 - `2025-08-15 16:09:08 +0530` — tighten sandboxed pandas timeout
+- `2025-08-15 16:54:35 +0530` — add benchmark notes
