@@ -216,3 +216,4 @@
 - `2025-08-15 16:09:08 +0530` — tighten sandboxed pandas timeout
 - `2025-08-15 16:54:35 +0530` — add benchmark notes
 - `2025-08-15 17:24:02 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-08-18 10:10:38 +0530` — update todo checklist
