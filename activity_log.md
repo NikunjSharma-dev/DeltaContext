@@ -219,3 +219,4 @@
 - `2025-08-18 10:10:38 +0530` — update todo checklist
 - `2025-08-18 11:07:25 +0530` — add libcst ast fallback check
 - `2025-08-18 14:02:04 +0530` — minor cleanup
+- `2025-08-19 22:18:18 +0530` — tune bm25 chunk ranking weights
