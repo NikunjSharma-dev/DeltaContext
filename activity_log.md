@@ -221,3 +221,4 @@
 - `2025-08-18 14:02:04 +0530` — minor cleanup
 - `2025-08-19 22:18:18 +0530` — tune bm25 chunk ranking weights
 - `2025-08-21 10:39:05 +0530` — tighten sandboxed pandas timeout
+- `2025-08-21 11:07:54 +0530` — refine watchdog debounce interval
