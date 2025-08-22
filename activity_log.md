@@ -226,3 +226,4 @@
 - `2025-08-22 11:38:43 +0530` — handle xxhash64 delta edge case
 - `2025-08-22 14:03:21 +0530` — add libcst ast fallback check
 - `2025-08-22 14:44:23 +0530` — update mcp tool schema notes
+- `2025-08-22 16:08:09 +0530` — tune bm25 chunk ranking weights
