@@ -223,3 +223,4 @@
 - `2025-08-21 10:39:05 +0530` — tighten sandboxed pandas timeout
 - `2025-08-21 11:07:54 +0530` — refine watchdog debounce interval
 - `2025-08-22 11:33:08 +0530` — improve error messages
+- `2025-08-22 11:38:43 +0530` — handle xxhash64 delta edge case
