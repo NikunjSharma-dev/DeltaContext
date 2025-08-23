@@ -230,3 +230,4 @@
 - `2025-08-22 18:55:25 +0530` — wip: parser adjustments
 - `2025-08-22 19:49:36 +0530` — add libcst ast fallback check
 - `2025-08-22 21:01:10 +0530` — tighten sandboxed pandas timeout
+- `2025-08-23 20:34:09 +0530` — handle xxhash64 delta edge case
