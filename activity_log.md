@@ -236,3 +236,4 @@
 - `2025-08-25 13:02:05 +0530` — improve error messages
 - `2025-08-25 14:04:51 +0530` — handle xxhash64 delta edge case
 - `2025-08-25 14:27:44 +0530` — minor cleanup
+- `2025-08-25 14:57:50 +0530` — refine watchdog debounce interval
