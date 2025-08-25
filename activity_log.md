@@ -233,3 +233,4 @@
 - `2025-08-23 20:34:09 +0530` — handle xxhash64 delta edge case
 - `2025-08-25 10:40:14 +0530` — update mcp tool schema notes
 - `2025-08-25 11:01:43 +0530` — handle xxhash64 delta edge case
+- `2025-08-25 13:02:05 +0530` — improve error messages
