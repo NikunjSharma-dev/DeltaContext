@@ -243,3 +243,4 @@
 - `2025-09-02 17:25:58 +0530` — reorganize module structure
 - `2025-09-02 18:42:27 +0530` — tune bm25 chunk ranking weights
 - `2025-09-02 19:41:10 +0530` — wip: parser adjustments
+- `2025-09-02 20:56:51 +0530` — tune bm25 chunk ranking weights
