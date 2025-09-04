@@ -248,3 +248,4 @@
 - `2025-09-04 11:29:35 +0530` — add libcst ast fallback check
 - `2025-09-04 12:59:20 +0530` — add benchmark notes
 - `2025-09-04 13:33:18 +0530` — misc updates
+- `2025-09-04 14:35:07 +0530` — polish documentation notes
