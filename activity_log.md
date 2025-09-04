@@ -246,3 +246,4 @@
 - `2025-09-02 20:56:51 +0530` — tune bm25 chunk ranking weights
 - `2025-09-04 11:08:01 +0530` — refine watchdog debounce interval
 - `2025-09-04 11:29:35 +0530` — add libcst ast fallback check
+- `2025-09-04 12:59:20 +0530` — add benchmark notes
