@@ -252,3 +252,4 @@
 - `2025-09-04 15:27:00 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-09-04 16:04:56 +0530` — improve error messages
 - `2025-09-05 13:46:05 +0530` — update todo checklist
+- `2025-09-06 18:25:52 +0530` — tighten sandboxed pandas timeout
