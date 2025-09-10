@@ -255,3 +255,4 @@
 - `2025-09-06 18:25:52 +0530` — tighten sandboxed pandas timeout
 - `2025-09-10 11:22:10 +0530` — refine watchdog debounce interval
 - `2025-09-10 11:52:59 +0530` — simplify config handling
+- `2025-09-10 12:52:23 +0530` — refine watchdog debounce interval
