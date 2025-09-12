@@ -260,3 +260,4 @@
 - `2025-09-12 14:30:17 +0530` — tighten sandboxed pandas timeout
 - `2025-09-12 14:57:08 +0530` — tune bm25 chunk ranking weights
 - `2025-09-12 16:26:47 +0530` — adjust logging output
+- `2025-09-12 17:52:12 +0530` — improve error messages
