@@ -258,3 +258,4 @@
 - `2025-09-10 12:52:23 +0530` — refine watchdog debounce interval
 - `2025-09-10 13:00:04 +0530` — add libcst ast fallback check
 - `2025-09-12 14:30:17 +0530` — tighten sandboxed pandas timeout
+- `2025-09-12 14:57:08 +0530` — tune bm25 chunk ranking weights
