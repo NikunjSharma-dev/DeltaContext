@@ -263,3 +263,4 @@
 - `2025-09-12 17:52:12 +0530` — improve error messages
 - `2025-09-12 18:41:25 +0530` — add libcst ast fallback check
 - `2025-09-12 19:39:59 +0530` — minor cleanup
+- `2025-09-18 15:20:53 +0530` — refine watchdog debounce interval
