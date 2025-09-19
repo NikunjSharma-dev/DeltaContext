@@ -265,3 +265,4 @@
 - `2025-09-12 19:39:59 +0530` — minor cleanup
 - `2025-09-18 15:20:53 +0530` — refine watchdog debounce interval
 - `2025-09-18 15:33:09 +0530` — minor cleanup
+- `2025-09-19 10:42:28 +0530` — handle xxhash64 delta edge case
