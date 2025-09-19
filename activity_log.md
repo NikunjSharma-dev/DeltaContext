@@ -267,3 +267,4 @@
 - `2025-09-18 15:33:09 +0530` — minor cleanup
 - `2025-09-19 10:42:28 +0530` — handle xxhash64 delta edge case
 - `2025-09-19 12:06:26 +0530` — adjust logging output
+- `2025-09-19 13:15:00 +0530` — add libcst ast fallback check
