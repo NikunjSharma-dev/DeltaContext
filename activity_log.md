@@ -269,3 +269,4 @@
 - `2025-09-19 12:06:26 +0530` — adjust logging output
 - `2025-09-19 13:15:00 +0530` — add libcst ast fallback check
 - `2025-09-23 20:02:58 +0530` — wip: parser adjustments
+- `2025-09-23 21:11:42 +0530` — handle xxhash64 delta edge case
