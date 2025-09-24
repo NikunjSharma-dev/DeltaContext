@@ -274,3 +274,4 @@
 - `2025-09-24 11:07:12 +0530` — misc updates
 - `2025-09-24 12:20:12 +0530` — update mcp tool schema notes
 - `2025-09-24 12:53:00 +0530` — improve error messages
+- `2025-09-24 14:00:52 +0530` — tighten sandboxed pandas timeout
