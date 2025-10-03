@@ -293,3 +293,4 @@
 - `2025-10-03 18:30:00 +0530` — reorganize module structure
 - `2025-10-03 19:11:45 +0530` — tighten validation checks
 - `2025-10-03 19:28:24 +0530` — wip: parser adjustments
+- `2025-10-03 19:35:20 +0530` — reduce sqlite fts5 reindex overhead
