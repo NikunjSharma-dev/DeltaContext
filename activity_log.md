@@ -292,3 +292,4 @@
 - `2025-10-03 17:52:31 +0530` — tighten sandboxed pandas timeout
 - `2025-10-03 18:30:00 +0530` — reorganize module structure
 - `2025-10-03 19:11:45 +0530` — tighten validation checks
+- `2025-10-03 19:28:24 +0530` — wip: parser adjustments
