@@ -290,3 +290,4 @@
 - `2025-10-03 16:46:24 +0530` — update mcp tool schema notes
 - `2025-10-03 17:28:40 +0530` — clean up formatting
 - `2025-10-03 17:52:31 +0530` — tighten sandboxed pandas timeout
+- `2025-10-03 18:30:00 +0530` — reorganize module structure
