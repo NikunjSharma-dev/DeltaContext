@@ -295,3 +295,4 @@
 - `2025-10-03 19:28:24 +0530` — wip: parser adjustments
 - `2025-10-03 19:35:20 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-10-03 19:45:40 +0530` — polish documentation notes
+- `2025-10-03 21:06:36 +0530` — tighten validation checks
