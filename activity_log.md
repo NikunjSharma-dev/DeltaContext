@@ -289,3 +289,4 @@
 - `2025-10-03 15:28:46 +0530` — update todo checklist
 - `2025-10-03 16:46:24 +0530` — update mcp tool schema notes
 - `2025-10-03 17:28:40 +0530` — clean up formatting
+- `2025-10-03 17:52:31 +0530` — tighten sandboxed pandas timeout
