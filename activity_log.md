@@ -298,3 +298,4 @@
 - `2025-10-03 21:06:36 +0530` — tighten validation checks
 - `2025-10-08 12:14:22 +0530` — fix edge case
 - `2025-10-08 13:30:21 +0530` — add benchmark notes
+- `2025-10-08 13:45:43 +0530` — update mcp tool schema notes
