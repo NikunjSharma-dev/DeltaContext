@@ -302,3 +302,4 @@
 - `2025-10-08 13:56:09 +0530` — add benchmark notes
 - `2025-10-08 14:08:58 +0530` — update todo checklist
 - `2025-10-08 14:57:26 +0530` — add libcst ast fallback check
+- `2025-10-08 15:53:14 +0530` — refactor helper logic
