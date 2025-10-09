@@ -304,3 +304,4 @@
 - `2025-10-08 14:57:26 +0530` — add libcst ast fallback check
 - `2025-10-08 15:53:14 +0530` — refactor helper logic
 - `2025-10-09 11:27:58 +0530` — tighten sandboxed pandas timeout
+- `2025-10-09 12:30:35 +0530` — reduce sqlite fts5 reindex overhead
