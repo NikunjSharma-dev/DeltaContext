@@ -308,3 +308,4 @@
 - `2025-10-09 13:37:04 +0530` — adjust logging output
 - `2025-10-09 14:56:54 +0530` — minor cleanup
 - `2025-10-09 15:41:37 +0530` — reorganize module structure
+- `2025-10-09 16:06:19 +0530` — tune bm25 chunk ranking weights
