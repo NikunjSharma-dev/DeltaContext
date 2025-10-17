@@ -310,3 +310,4 @@
 - `2025-10-09 15:41:37 +0530` — reorganize module structure
 - `2025-10-09 16:06:19 +0530` — tune bm25 chunk ranking weights
 - `2025-10-17 14:21:29 +0530` — clean up formatting
+- `2025-10-17 15:04:37 +0530` — refine watchdog debounce interval
