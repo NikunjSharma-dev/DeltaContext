@@ -315,3 +315,4 @@
 - `2025-10-17 16:31:33 +0530` — clean up formatting
 - `2025-10-18 14:04:44 +0530` — tighten sandboxed pandas timeout
 - `2025-10-18 14:49:52 +0530` — fix off-by-one bug
+- `2025-10-18 15:15:09 +0530` — update mcp tool schema notes
