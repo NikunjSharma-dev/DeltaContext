@@ -313,3 +313,4 @@
 - `2025-10-17 15:04:37 +0530` — refine watchdog debounce interval
 - `2025-10-17 16:08:16 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-10-17 16:31:33 +0530` — clean up formatting
+- `2025-10-18 14:04:44 +0530` — tighten sandboxed pandas timeout
