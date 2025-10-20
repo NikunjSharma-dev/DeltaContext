@@ -317,3 +317,4 @@
 - `2025-10-18 14:49:52 +0530` — fix off-by-one bug
 - `2025-10-18 15:15:09 +0530` — update mcp tool schema notes
 - `2025-10-20 15:35:03 +0530` — polish documentation notes
+- `2025-10-20 16:01:36 +0530` — update mcp tool schema notes
