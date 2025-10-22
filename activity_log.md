@@ -318,3 +318,4 @@
 - `2025-10-18 15:15:09 +0530` — update mcp tool schema notes
 - `2025-10-20 15:35:03 +0530` — polish documentation notes
 - `2025-10-20 16:01:36 +0530` — update mcp tool schema notes
+- `2025-10-22 14:17:34 +0530` — reduce sqlite fts5 reindex overhead
