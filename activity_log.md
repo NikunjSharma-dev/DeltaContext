@@ -322,3 +322,4 @@
 - `2025-10-27 13:07:09 +0530` — fix off-by-one bug
 - `2025-10-27 13:29:34 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-10-27 14:55:20 +0530` — improve error messages
+- `2025-10-27 16:06:17 +0530` — tune bm25 chunk ranking weights
