@@ -325,3 +325,4 @@
 - `2025-10-27 16:06:17 +0530` — tune bm25 chunk ranking weights
 - `2025-10-27 16:39:43 +0530` — reorganize module structure
 - `2025-10-29 12:24:05 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-10-29 13:37:25 +0530` — tune bm25 chunk ranking weights
