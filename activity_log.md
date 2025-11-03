@@ -327,3 +327,4 @@
 - `2025-10-29 12:24:05 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-10-29 13:37:25 +0530` — tune bm25 chunk ranking weights
 - `2025-11-03 13:05:31 +0530` — simplify config handling
+- `2025-11-03 17:08:05 +0530` — reduce sqlite fts5 reindex overhead
