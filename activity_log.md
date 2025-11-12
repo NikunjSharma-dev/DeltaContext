@@ -329,3 +329,4 @@
 - `2025-11-03 13:05:31 +0530` — simplify config handling
 - `2025-11-03 17:08:05 +0530` — reduce sqlite fts5 reindex overhead
 - `2025-11-07 13:06:52 +0530` — update mcp tool schema notes
+- `2025-11-12 13:30:23 +0530` — wip: parser adjustments
