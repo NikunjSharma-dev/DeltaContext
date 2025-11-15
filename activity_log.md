@@ -331,3 +331,4 @@
 - `2025-11-07 13:06:52 +0530` — update mcp tool schema notes
 - `2025-11-12 13:30:23 +0530` — wip: parser adjustments
 - `2025-11-13 22:47:18 +0530` — handle xxhash64 delta edge case
+- `2025-11-15 11:59:44 +0530` — reduce sqlite fts5 reindex overhead
