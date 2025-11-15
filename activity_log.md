@@ -338,3 +338,4 @@
 - `2025-11-15 14:45:12 +0530` — fix off-by-one bug
 - `2025-11-15 15:57:03 +0530` — update notes
 - `2025-11-15 16:35:03 +0530` — tighten validation checks
+- `2025-11-15 16:56:35 +0530` — reorganize module structure
