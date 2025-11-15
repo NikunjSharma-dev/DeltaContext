@@ -335,3 +335,4 @@
 - `2025-11-15 12:09:08 +0530` — tighten sandboxed pandas timeout
 - `2025-11-15 13:33:23 +0530` — tune bm25 chunk ranking weights
 - `2025-11-15 13:47:07 +0530` — reduce sqlite fts5 reindex overhead
+- `2025-11-15 14:45:12 +0530` — fix off-by-one bug
