@@ -339,3 +339,4 @@
 - `2025-11-15 15:57:03 +0530` — update notes
 - `2025-11-15 16:35:03 +0530` — tighten validation checks
 - `2025-11-15 16:56:35 +0530` — reorganize module structure
+- `2025-11-15 17:53:23 +0530` — wip: parser adjustments
