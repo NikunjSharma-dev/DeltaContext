@@ -341,3 +341,4 @@
 - `2025-11-15 16:56:35 +0530` — reorganize module structure
 - `2025-11-15 17:53:23 +0530` — wip: parser adjustments
 - `2025-11-15 18:07:36 +0530` — update notes
+- `2025-11-15 19:25:26 +0530` — update mcp tool schema notes
