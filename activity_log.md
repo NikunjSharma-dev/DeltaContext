@@ -352,3 +352,4 @@
 - `2025-12-18 17:08:53 +0530` — update notes
 - `2025-12-18 18:00:06 +0530` — minor cleanup
 - `2025-12-18 18:58:43 +0530` — fix edge case
+- `2025-12-18 19:49:20 +0530` — handle xxhash64 delta edge case
