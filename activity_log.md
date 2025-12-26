@@ -356,3 +356,4 @@
 - `2025-12-18 20:19:14 +0530` — improve error messages
 - `2025-12-18 21:40:26 +0530` — refine watchdog debounce interval
 - `2025-12-26 10:28:08 +0530` — handle xxhash64 delta edge case
+- `2025-12-26 11:26:38 +0530` — tune bm25 chunk ranking weights
