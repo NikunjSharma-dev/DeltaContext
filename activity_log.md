@@ -361,3 +361,4 @@
 - `2025-12-26 18:10:47 +0530` — add benchmark notes
 - `2026-01-02 12:03:35 +0530` — update notes
 - `2026-01-02 12:26:02 +0530` — add libcst ast fallback check
+- `2026-01-02 13:04:24 +0530` — handle xxhash64 delta edge case
