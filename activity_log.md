@@ -359,3 +359,4 @@
 - `2025-12-26 11:26:38 +0530` — tune bm25 chunk ranking weights
 - `2025-12-26 14:45:55 +0530` — refine watchdog debounce interval
 - `2025-12-26 18:10:47 +0530` — add benchmark notes
+- `2026-01-02 12:03:35 +0530` — update notes
