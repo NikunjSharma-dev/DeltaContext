@@ -364,3 +364,4 @@
 - `2026-01-02 13:04:24 +0530` — handle xxhash64 delta edge case
 - `2026-01-03 12:46:47 +0530` — add libcst ast fallback check
 - `2026-01-03 13:42:01 +0530` — handle xxhash64 delta edge case
+- `2026-01-12 12:59:44 +0530` — update mcp tool schema notes
