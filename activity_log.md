@@ -370,3 +370,4 @@
 - `2026-01-12 15:16:46 +0530` — fix edge case
 - `2026-01-23 16:25:41 +0530` — wip: parser adjustments
 - `2026-01-23 17:16:52 +0530` — adjust logging output
+- `2026-01-23 18:21:06 +0530` — tighten sandboxed pandas timeout
