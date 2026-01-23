@@ -368,3 +368,4 @@
 - `2026-01-12 14:11:36 +0530` — improve error messages
 - `2026-01-12 14:42:53 +0530` — update notes
 - `2026-01-12 15:16:46 +0530` — fix edge case
+- `2026-01-23 16:25:41 +0530` — wip: parser adjustments
