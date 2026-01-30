@@ -371,3 +371,4 @@
 - `2026-01-23 16:25:41 +0530` — wip: parser adjustments
 - `2026-01-23 17:16:52 +0530` — adjust logging output
 - `2026-01-23 18:21:06 +0530` — tighten sandboxed pandas timeout
+- `2026-01-30 14:07:33 +0530` — add libcst ast fallback check
