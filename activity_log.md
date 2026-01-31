@@ -373,3 +373,4 @@
 - `2026-01-23 18:21:06 +0530` — tighten sandboxed pandas timeout
 - `2026-01-30 14:07:33 +0530` — add libcst ast fallback check
 - `2026-01-31 13:51:03 +0530` — tune bm25 chunk ranking weights
+- `2026-01-31 14:11:33 +0530` — fix edge case
