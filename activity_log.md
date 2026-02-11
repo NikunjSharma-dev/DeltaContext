@@ -384,3 +384,4 @@
 - `2026-02-11 17:52:09 +0530` — update notes
 - `2026-02-11 18:53:46 +0530` — fix off-by-one bug
 - `2026-02-11 20:10:08 +0530` — fix edge case
+- `2026-02-11 21:33:31 +0530` — add libcst ast fallback check
