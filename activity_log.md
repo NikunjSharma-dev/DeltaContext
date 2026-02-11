@@ -379,3 +379,4 @@
 - `2026-02-11 13:56:19 +0530` — refine watchdog debounce interval
 - `2026-02-11 15:07:17 +0530` — polish documentation notes
 - `2026-02-11 16:25:41 +0530` — wip: parser adjustments
+- `2026-02-11 16:36:09 +0530` — update mcp tool schema notes
