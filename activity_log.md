@@ -388,3 +388,4 @@
 - `2026-02-11 21:42:13 +0530` — improve error messages
 - `2026-02-14 11:02:00 +0530` — tighten sandboxed pandas timeout
 - `2026-02-14 11:26:05 +0530` — adjust logging output
+- `2026-02-14 12:35:29 +0530` — reorganize module structure
