@@ -386,3 +386,4 @@
 - `2026-02-11 20:10:08 +0530` — fix edge case
 - `2026-02-11 21:33:31 +0530` — add libcst ast fallback check
 - `2026-02-11 21:42:13 +0530` — improve error messages
+- `2026-02-14 11:02:00 +0530` — tighten sandboxed pandas timeout
