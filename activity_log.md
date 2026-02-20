@@ -393,3 +393,4 @@
 - `2026-02-14 14:43:39 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-02-14 17:43:12 +0530` — tune bm25 chunk ranking weights
 - `2026-02-16 19:07:38 +0530` — update mcp tool schema notes
+- `2026-02-20 11:09:42 +0530` — reduce sqlite fts5 reindex overhead
