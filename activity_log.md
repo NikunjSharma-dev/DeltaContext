@@ -397,3 +397,4 @@
 - `2026-02-20 11:30:24 +0530` — add libcst ast fallback check
 - `2026-02-20 11:39:48 +0530` — update notes
 - `2026-02-24 10:02:44 +0530` — handle xxhash64 delta edge case
+- `2026-02-24 10:29:58 +0530` — tighten sandboxed pandas timeout
