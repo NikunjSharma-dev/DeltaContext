@@ -406,3 +406,4 @@
 - `2026-02-24 14:41:19 +0530` — adjust logging output
 - `2026-02-24 15:23:20 +0530` — handle xxhash64 delta edge case
 - `2026-02-24 15:53:06 +0530` — add libcst ast fallback check
+- `2026-02-24 17:21:32 +0530` — reduce sqlite fts5 reindex overhead
