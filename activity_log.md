@@ -403,3 +403,4 @@
 - `2026-02-24 12:23:47 +0530` — simplify config handling
 - `2026-02-24 12:47:07 +0530` — update notes
 - `2026-02-24 13:12:46 +0530` — add benchmark notes
+- `2026-02-24 14:41:19 +0530` — adjust logging output
