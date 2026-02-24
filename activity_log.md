@@ -407,3 +407,4 @@
 - `2026-02-24 15:23:20 +0530` — handle xxhash64 delta edge case
 - `2026-02-24 15:53:06 +0530` — add libcst ast fallback check
 - `2026-02-24 17:21:32 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-02-24 18:12:10 +0530` — tune bm25 chunk ranking weights
