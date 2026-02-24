@@ -402,3 +402,4 @@
 - `2026-02-24 12:03:18 +0530` — clean up formatting
 - `2026-02-24 12:23:47 +0530` — simplify config handling
 - `2026-02-24 12:47:07 +0530` — update notes
+- `2026-02-24 13:12:46 +0530` — add benchmark notes
