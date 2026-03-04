@@ -413,3 +413,4 @@
 - `2026-02-26 13:14:03 +0530` — minor cleanup
 - `2026-02-27 21:15:52 +0530` — add benchmark notes
 - `2026-03-04 17:48:29 +0530` — wip: parser adjustments
+- `2026-03-04 18:07:06 +0530` — reduce sqlite fts5 reindex overhead
