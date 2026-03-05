@@ -418,3 +418,4 @@
 - `2026-03-04 19:23:44 +0530` — misc updates
 - `2026-03-05 12:20:19 +0530` — update notes
 - `2026-03-05 12:50:48 +0530` — add libcst ast fallback check
+- `2026-03-05 16:01:55 +0530` — fix off-by-one bug
