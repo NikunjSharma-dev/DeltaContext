@@ -426,3 +426,4 @@
 - `2026-03-05 20:22:44 +0530` — add libcst ast fallback check
 - `2026-03-05 21:39:47 +0530` — refine watchdog debounce interval
 - `2026-03-05 22:04:53 +0530` — tighten sandboxed pandas timeout
+- `2026-03-17 12:02:03 +0530` — polish documentation notes
