@@ -435,3 +435,4 @@
 - `2026-03-25 11:06:14 +0530` — improve error messages
 - `2026-03-25 12:08:37 +0530` — adjust logging output
 - `2026-03-25 12:41:47 +0530` — update mcp tool schema notes
+- `2026-03-25 14:02:57 +0530` — fix edge case
