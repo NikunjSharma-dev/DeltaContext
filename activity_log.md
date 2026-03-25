@@ -436,3 +436,4 @@
 - `2026-03-25 12:08:37 +0530` — adjust logging output
 - `2026-03-25 12:41:47 +0530` — update mcp tool schema notes
 - `2026-03-25 14:02:57 +0530` — fix edge case
+- `2026-03-25 14:44:35 +0530` — handle xxhash64 delta edge case
