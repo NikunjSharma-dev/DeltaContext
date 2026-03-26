@@ -443,3 +443,4 @@
 - `2026-03-25 17:49:19 +0530` — add benchmark notes
 - `2026-03-25 19:02:09 +0530` — add libcst ast fallback check
 - `2026-03-25 19:51:32 +0530` — minor cleanup
+- `2026-03-26 12:42:48 +0530` — adjust logging output
