@@ -450,3 +450,4 @@
 - `2026-03-30 16:35:00 +0530` — adjust logging output
 - `2026-03-30 18:00:22 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-03-30 18:25:05 +0530` — tighten sandboxed pandas timeout
+- `2026-03-30 19:25:41 +0530` — add libcst ast fallback check
