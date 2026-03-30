@@ -447,3 +447,4 @@
 - `2026-03-26 15:30:15 +0530` — handle xxhash64 delta edge case
 - `2026-03-30 15:24:32 +0530` — refine watchdog debounce interval
 - `2026-03-30 15:57:39 +0530` — handle xxhash64 delta edge case
+- `2026-03-30 16:35:00 +0530` — adjust logging output
