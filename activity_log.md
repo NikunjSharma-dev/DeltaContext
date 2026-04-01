@@ -452,3 +452,4 @@
 - `2026-03-30 18:25:05 +0530` — tighten sandboxed pandas timeout
 - `2026-03-30 19:25:41 +0530` — add libcst ast fallback check
 - `2026-03-31 13:54:25 +0530` — simplify config handling
+- `2026-04-01 19:31:59 +0530` — update notes
