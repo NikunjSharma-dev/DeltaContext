@@ -455,3 +455,4 @@
 - `2026-04-01 19:31:59 +0530` — update notes
 - `2026-04-04 13:42:28 +0530` — clean up formatting
 - `2026-04-04 14:44:54 +0530` — add benchmark notes
+- `2026-04-04 15:41:09 +0530` — tune bm25 chunk ranking weights
