@@ -459,3 +459,4 @@
 - `2026-04-04 17:10:42 +0530` — improve error messages
 - `2026-04-04 18:13:41 +0530` — wip: parser adjustments
 - `2026-04-04 18:28:39 +0530` — simplify config handling
+- `2026-04-06 18:07:41 +0530` — wip: parser adjustments
