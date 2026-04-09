@@ -461,3 +461,4 @@
 - `2026-04-04 18:28:39 +0530` — simplify config handling
 - `2026-04-06 18:07:41 +0530` — wip: parser adjustments
 - `2026-04-09 20:27:56 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-04-09 20:55:51 +0530` — refine watchdog debounce interval
