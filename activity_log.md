@@ -468,3 +468,4 @@
 - `2026-04-10 15:05:58 +0530` — misc updates
 - `2026-04-10 16:05:23 +0530` — refine watchdog debounce interval
 - `2026-04-10 16:38:08 +0530` — update todo checklist
+- `2026-04-10 17:37:48 +0530` — tune bm25 chunk ranking weights
