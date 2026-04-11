@@ -471,3 +471,4 @@
 - `2026-04-10 17:37:48 +0530` — tune bm25 chunk ranking weights
 - `2026-04-10 18:25:44 +0530` — update notes
 - `2026-04-11 10:49:14 +0530` — fix off-by-one bug
+- `2026-04-11 11:21:48 +0530` — improve error messages
