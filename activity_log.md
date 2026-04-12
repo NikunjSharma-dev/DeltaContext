@@ -473,3 +473,4 @@
 - `2026-04-11 10:49:14 +0530` — fix off-by-one bug
 - `2026-04-11 11:21:48 +0530` — improve error messages
 - `2026-04-12 15:11:27 +0530` — adjust logging output
+- `2026-04-12 15:45:29 +0530` — reorganize module structure
