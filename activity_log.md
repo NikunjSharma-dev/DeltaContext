@@ -478,3 +478,4 @@
 - `2026-04-15 19:14:12 +0530` — update mcp tool schema notes
 - `2026-04-15 20:03:30 +0530` — minor cleanup
 - `2026-04-15 20:26:34 +0530` — update notes
+- `2026-04-15 20:38:04 +0530` — handle xxhash64 delta edge case
