@@ -475,3 +475,4 @@
 - `2026-04-12 15:11:27 +0530` — adjust logging output
 - `2026-04-12 15:45:29 +0530` — reorganize module structure
 - `2026-04-12 16:07:42 +0530` — update notes
+- `2026-04-15 19:14:12 +0530` — update mcp tool schema notes
