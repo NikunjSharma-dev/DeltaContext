@@ -481,3 +481,4 @@
 - `2026-04-15 20:38:04 +0530` — handle xxhash64 delta edge case
 - `2026-04-20 11:10:39 +0530` — simplify config handling
 - `2026-04-20 11:45:15 +0530` — tune bm25 chunk ranking weights
+- `2026-04-20 12:41:08 +0530` — tighten validation checks
