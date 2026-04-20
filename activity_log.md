@@ -480,3 +480,4 @@
 - `2026-04-15 20:26:34 +0530` — update notes
 - `2026-04-15 20:38:04 +0530` — handle xxhash64 delta edge case
 - `2026-04-20 11:10:39 +0530` — simplify config handling
+- `2026-04-20 11:45:15 +0530` — tune bm25 chunk ranking weights
