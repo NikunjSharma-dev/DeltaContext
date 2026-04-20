@@ -479,3 +479,4 @@
 - `2026-04-15 20:03:30 +0530` — minor cleanup
 - `2026-04-15 20:26:34 +0530` — update notes
 - `2026-04-15 20:38:04 +0530` — handle xxhash64 delta edge case
+- `2026-04-20 11:10:39 +0530` — simplify config handling
