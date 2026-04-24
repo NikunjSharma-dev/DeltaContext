@@ -489,3 +489,4 @@
 - `2026-04-24 13:32:51 +0530` — clean up formatting
 - `2026-04-24 14:39:53 +0530` — misc updates
 - `2026-04-24 15:13:24 +0530` — update mcp tool schema notes
+- `2026-04-24 16:36:42 +0530` — tighten sandboxed pandas timeout
