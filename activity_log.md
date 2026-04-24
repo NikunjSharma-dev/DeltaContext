@@ -484,3 +484,4 @@
 - `2026-04-20 12:41:08 +0530` — tighten validation checks
 - `2026-04-20 13:36:50 +0530` — tune bm25 chunk ranking weights
 - `2026-04-24 11:03:33 +0530` — refine watchdog debounce interval
+- `2026-04-24 11:40:26 +0530` — wip: parser adjustments
