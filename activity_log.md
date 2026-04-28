@@ -495,3 +495,4 @@
 - `2026-04-28 12:51:38 +0530` — tighten sandboxed pandas timeout
 - `2026-04-28 13:00:45 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-04-28 13:14:38 +0530` — reorganize module structure
+- `2026-04-28 14:31:34 +0530` — fix edge case
