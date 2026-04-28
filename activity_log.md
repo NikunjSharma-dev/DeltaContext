@@ -494,3 +494,4 @@
 - `2026-04-28 12:07:47 +0530` — simplify config handling
 - `2026-04-28 12:51:38 +0530` — tighten sandboxed pandas timeout
 - `2026-04-28 13:00:45 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-04-28 13:14:38 +0530` — reorganize module structure
