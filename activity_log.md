@@ -492,3 +492,4 @@
 - `2026-04-24 16:36:42 +0530` — tighten sandboxed pandas timeout
 - `2026-04-28 11:31:37 +0530` — minor cleanup
 - `2026-04-28 12:07:47 +0530` — simplify config handling
+- `2026-04-28 12:51:38 +0530` — tighten sandboxed pandas timeout
