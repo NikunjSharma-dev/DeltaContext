@@ -497,3 +497,4 @@
 - `2026-04-28 13:14:38 +0530` — reorganize module structure
 - `2026-04-28 14:31:34 +0530` — fix edge case
 - `2026-04-28 15:37:11 +0530` — update mcp tool schema notes
+- `2026-04-29 13:33:05 +0530` — add benchmark notes
