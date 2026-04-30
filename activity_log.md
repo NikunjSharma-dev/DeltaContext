@@ -502,3 +502,4 @@
 - `2026-04-30 11:57:54 +0530` — add benchmark notes
 - `2026-04-30 12:33:58 +0530` — add libcst ast fallback check
 - `2026-04-30 13:33:44 +0530` — update todo checklist
+- `2026-04-30 14:41:16 +0530` — adjust logging output
