@@ -500,3 +500,4 @@
 - `2026-04-29 13:33:05 +0530` — add benchmark notes
 - `2026-04-29 14:32:21 +0530` — update todo checklist
 - `2026-04-30 11:57:54 +0530` — add benchmark notes
+- `2026-04-30 12:33:58 +0530` — add libcst ast fallback check
