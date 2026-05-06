@@ -508,3 +508,4 @@
 - `2026-04-30 15:48:45 +0530` — reorganize module structure
 - `2026-05-02 14:04:12 +0530` — clean up formatting
 - `2026-05-02 15:13:13 +0530` — misc updates
+- `2026-05-06 14:56:44 +0530` — improve error messages
