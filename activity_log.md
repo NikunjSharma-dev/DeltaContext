@@ -510,3 +510,4 @@
 - `2026-05-02 15:13:13 +0530` — misc updates
 - `2026-05-06 14:56:44 +0530` — improve error messages
 - `2026-05-12 20:07:58 +0530` — polish documentation notes
+- `2026-05-13 11:44:29 +0530` — simplify config handling
