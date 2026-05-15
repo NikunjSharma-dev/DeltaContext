@@ -512,3 +512,4 @@
 - `2026-05-12 20:07:58 +0530` — polish documentation notes
 - `2026-05-13 11:44:29 +0530` — simplify config handling
 - `2026-05-13 13:04:11 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-05-15 12:10:55 +0530` — reorganize module structure
