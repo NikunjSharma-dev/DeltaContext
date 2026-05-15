@@ -517,3 +517,4 @@
 - `2026-05-15 13:59:10 +0530` — add libcst ast fallback check
 - `2026-05-15 14:47:02 +0530` — polish documentation notes
 - `2026-05-15 15:36:23 +0530` — tighten sandboxed pandas timeout
+- `2026-05-15 16:17:40 +0530` — update mcp tool schema notes
