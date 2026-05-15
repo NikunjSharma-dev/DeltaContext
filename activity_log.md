@@ -515,3 +515,4 @@
 - `2026-05-15 12:10:55 +0530` — reorganize module structure
 - `2026-05-15 13:29:51 +0530` — handle xxhash64 delta edge case
 - `2026-05-15 13:59:10 +0530` — add libcst ast fallback check
+- `2026-05-15 14:47:02 +0530` — polish documentation notes
