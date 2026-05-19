@@ -522,3 +522,4 @@
 - `2026-05-19 12:39:45 +0530` — adjust logging output
 - `2026-05-19 12:55:40 +0530` — tighten sandboxed pandas timeout
 - `2026-05-19 14:06:54 +0530` — handle xxhash64 delta edge case
+- `2026-05-19 15:26:58 +0530` — misc updates
