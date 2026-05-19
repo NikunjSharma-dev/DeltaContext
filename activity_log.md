@@ -523,3 +523,4 @@
 - `2026-05-19 12:55:40 +0530` — tighten sandboxed pandas timeout
 - `2026-05-19 14:06:54 +0530` — handle xxhash64 delta edge case
 - `2026-05-19 15:26:58 +0530` — misc updates
+- `2026-05-19 16:36:56 +0530` — refactor helper logic
