@@ -520,3 +520,4 @@
 - `2026-05-15 16:17:40 +0530` — update mcp tool schema notes
 - `2026-05-15 17:12:26 +0530` — add benchmark notes
 - `2026-05-19 12:39:45 +0530` — adjust logging output
+- `2026-05-19 12:55:40 +0530` — tighten sandboxed pandas timeout
