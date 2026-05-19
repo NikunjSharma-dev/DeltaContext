@@ -528,3 +528,4 @@
 - `2026-05-19 18:23:53 +0530` — wip: parser adjustments
 - `2026-05-19 19:02:39 +0530` — adjust logging output
 - `2026-05-19 19:57:27 +0530` — tune bm25 chunk ranking weights
+- `2026-05-19 21:25:36 +0530` — refine watchdog debounce interval
