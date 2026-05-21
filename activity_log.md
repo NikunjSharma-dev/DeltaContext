@@ -530,3 +530,4 @@
 - `2026-05-19 19:57:27 +0530` — tune bm25 chunk ranking weights
 - `2026-05-19 21:25:36 +0530` — refine watchdog debounce interval
 - `2026-05-21 10:07:02 +0530` — refactor helper logic
+- `2026-05-21 10:58:52 +0530` — add libcst ast fallback check
