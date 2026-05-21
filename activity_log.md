@@ -534,3 +534,4 @@
 - `2026-05-21 11:12:34 +0530` — refactor helper logic
 - `2026-05-21 12:02:54 +0530` — simplify config handling
 - `2026-05-21 12:43:40 +0530` — tune bm25 chunk ranking weights
+- `2026-05-21 14:40:49 +0530` — wip: parser adjustments
