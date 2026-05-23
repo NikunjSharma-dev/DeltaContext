@@ -539,3 +539,4 @@
 - `2026-05-23 16:01:25 +0530` — handle xxhash64 delta edge case
 - `2026-05-23 17:29:27 +0530` — fix off-by-one bug
 - `2026-05-23 18:35:35 +0530` — improve error messages
+- `2026-05-23 19:33:12 +0530` — simplify config handling
