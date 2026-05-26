@@ -545,3 +545,4 @@
 - `2026-05-26 14:04:15 +0530` — reorganize module structure
 - `2026-05-26 16:31:43 +0530` — handle xxhash64 delta edge case
 - `2026-05-26 17:30:15 +0530` — fix off-by-one bug
+- `2026-05-26 18:42:09 +0530` — wip: parser adjustments
