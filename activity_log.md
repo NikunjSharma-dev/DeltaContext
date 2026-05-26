@@ -548,3 +548,4 @@
 - `2026-05-26 18:42:09 +0530` — wip: parser adjustments
 - `2026-05-26 19:43:59 +0530` — tune bm25 chunk ranking weights
 - `2026-05-26 20:27:46 +0530` — add libcst ast fallback check
+- `2026-05-26 22:02:55 +0530` — handle xxhash64 delta edge case
