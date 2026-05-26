@@ -541,3 +541,4 @@
 - `2026-05-23 18:35:35 +0530` — improve error messages
 - `2026-05-23 19:33:12 +0530` — simplify config handling
 - `2026-05-23 20:34:34 +0530` — adjust logging output
+- `2026-05-26 13:20:09 +0530` — tune bm25 chunk ranking weights
