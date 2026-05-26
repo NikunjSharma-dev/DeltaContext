@@ -543,3 +543,4 @@
 - `2026-05-23 20:34:34 +0530` — adjust logging output
 - `2026-05-26 13:20:09 +0530` — tune bm25 chunk ranking weights
 - `2026-05-26 14:04:15 +0530` — reorganize module structure
+- `2026-05-26 16:31:43 +0530` — handle xxhash64 delta edge case
