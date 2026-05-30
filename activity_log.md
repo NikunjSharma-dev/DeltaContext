@@ -550,3 +550,4 @@
 - `2026-05-26 20:27:46 +0530` — add libcst ast fallback check
 - `2026-05-26 22:02:55 +0530` — handle xxhash64 delta edge case
 - `2026-05-30 17:24:08 +0530` — add benchmark notes
+- `2026-05-30 17:56:30 +0530` — tune bm25 chunk ranking weights
