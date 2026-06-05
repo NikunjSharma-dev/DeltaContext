@@ -553,3 +553,4 @@
 - `2026-05-30 17:56:30 +0530` — tune bm25 chunk ranking weights
 - `2026-06-05 14:09:06 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-06-05 15:27:10 +0530` — tighten validation checks
+- `2026-06-05 16:37:24 +0530` — update notes
