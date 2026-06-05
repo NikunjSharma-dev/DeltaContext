@@ -551,3 +551,4 @@
 - `2026-05-26 22:02:55 +0530` — handle xxhash64 delta edge case
 - `2026-05-30 17:24:08 +0530` — add benchmark notes
 - `2026-05-30 17:56:30 +0530` — tune bm25 chunk ranking weights
+- `2026-06-05 14:09:06 +0530` — reduce sqlite fts5 reindex overhead
