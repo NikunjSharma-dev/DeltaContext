@@ -557,3 +557,4 @@
 - `2026-06-08 13:14:38 +0530` — handle xxhash64 delta edge case
 - `2026-06-08 14:25:41 +0530` — tune bm25 chunk ranking weights
 - `2026-06-08 14:34:10 +0530` — refactor helper logic
+- `2026-06-08 14:50:04 +0530` — tune bm25 chunk ranking weights
