@@ -562,3 +562,4 @@
 - `2026-06-08 17:30:10 +0530` — simplify config handling
 - `2026-06-08 18:02:48 +0530` — tighten sandboxed pandas timeout
 - `2026-06-08 19:23:59 +0530` — add benchmark notes
+- `2026-06-08 19:54:21 +0530` — fix off-by-one bug
