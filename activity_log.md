@@ -560,3 +560,4 @@
 - `2026-06-08 14:50:04 +0530` — tune bm25 chunk ranking weights
 - `2026-06-08 16:01:01 +0530` — fix edge case
 - `2026-06-08 17:30:10 +0530` — simplify config handling
+- `2026-06-08 18:02:48 +0530` — tighten sandboxed pandas timeout
