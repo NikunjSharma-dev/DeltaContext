@@ -554,3 +554,4 @@
 - `2026-06-05 14:09:06 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-06-05 15:27:10 +0530` — tighten validation checks
 - `2026-06-05 16:37:24 +0530` — update notes
+- `2026-06-08 13:14:38 +0530` — handle xxhash64 delta edge case
