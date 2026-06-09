@@ -564,3 +564,4 @@
 - `2026-06-08 19:23:59 +0530` — add benchmark notes
 - `2026-06-08 19:54:21 +0530` — fix off-by-one bug
 - `2026-06-08 20:07:50 +0530` — fix edge case
+- `2026-06-09 15:49:32 +0530` — tighten sandboxed pandas timeout
