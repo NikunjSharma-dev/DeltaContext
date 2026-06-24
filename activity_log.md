@@ -566,3 +566,4 @@
 - `2026-06-08 20:07:50 +0530` — fix edge case
 - `2026-06-09 15:49:32 +0530` — tighten sandboxed pandas timeout
 - `2026-06-24 21:48:15 +0530` — add libcst ast fallback check
+- `2026-06-24 22:25:16 +0530` — update mcp tool schema notes
