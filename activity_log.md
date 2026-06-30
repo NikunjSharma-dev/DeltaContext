@@ -567,3 +567,4 @@
 - `2026-06-09 15:49:32 +0530` — tighten sandboxed pandas timeout
 - `2026-06-24 21:48:15 +0530` — add libcst ast fallback check
 - `2026-06-24 22:25:16 +0530` — update mcp tool schema notes
+- `2026-06-30 16:25:32 +0530` — tighten sandboxed pandas timeout
