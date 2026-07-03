@@ -572,3 +572,4 @@
 - `2026-07-01 13:49:43 +0530` — refine watchdog debounce interval
 - `2026-07-03 18:16:48 +0530` — fix edge case
 - `2026-07-03 18:35:02 +0530` — reorganize module structure
+- `2026-07-03 19:49:47 +0530` — tighten sandboxed pandas timeout
