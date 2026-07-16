@@ -582,3 +582,4 @@
 - `2026-07-16 14:13:06 +0530` — refine watchdog debounce interval
 - `2026-07-16 14:47:51 +0530` — handle xxhash64 delta edge case
 - `2026-07-16 15:52:23 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-07-16 16:18:49 +0530` — wip: parser adjustments
