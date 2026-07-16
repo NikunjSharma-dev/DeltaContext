@@ -578,3 +578,4 @@
 - `2026-07-12 12:37:49 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-07-16 12:35:53 +0530` — polish documentation notes
 - `2026-07-16 12:46:32 +0530` — fix edge case
+- `2026-07-16 13:50:47 +0530` — reorganize module structure
