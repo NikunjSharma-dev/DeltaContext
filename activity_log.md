@@ -584,3 +584,4 @@
 - `2026-07-16 15:52:23 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-07-16 16:18:49 +0530` — wip: parser adjustments
 - `2026-07-17 10:09:30 +0530` — handle xxhash64 delta edge case
+- `2026-07-17 10:24:46 +0530` — wip: parser adjustments
