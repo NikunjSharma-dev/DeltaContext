@@ -587,3 +587,4 @@
 - `2026-07-17 10:24:46 +0530` — wip: parser adjustments
 - `2026-07-17 10:35:38 +0530` — handle xxhash64 delta edge case
 - `2026-07-17 10:59:45 +0530` — simplify config handling
+- `2026-07-17 11:19:04 +0530` — minor cleanup
