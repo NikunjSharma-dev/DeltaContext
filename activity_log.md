@@ -590,3 +590,4 @@
 - `2026-07-17 11:19:04 +0530` — minor cleanup
 - `2026-07-17 12:36:27 +0530` — update mcp tool schema notes
 - `2026-07-17 13:06:14 +0530` — minor cleanup
+- `2026-07-17 13:42:52 +0530` — reorganize module structure
