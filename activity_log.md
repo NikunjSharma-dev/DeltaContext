@@ -589,3 +589,4 @@
 - `2026-07-17 10:59:45 +0530` — simplify config handling
 - `2026-07-17 11:19:04 +0530` — minor cleanup
 - `2026-07-17 12:36:27 +0530` — update mcp tool schema notes
+- `2026-07-17 13:06:14 +0530` — minor cleanup
