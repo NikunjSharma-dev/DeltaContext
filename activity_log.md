@@ -596,3 +596,4 @@
 - `2026-07-18 15:52:39 +0530` — update notes
 - `2026-07-18 16:32:31 +0530` — fix edge case
 - `2026-07-18 17:00:36 +0530` — refine watchdog debounce interval
+- `2026-07-19 11:24:23 +0530` — wip: parser adjustments
