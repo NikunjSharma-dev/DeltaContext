@@ -598,3 +598,4 @@
 - `2026-07-18 17:00:36 +0530` — refine watchdog debounce interval
 - `2026-07-19 11:24:23 +0530` — wip: parser adjustments
 - `2026-07-19 11:53:06 +0530` — update todo checklist
+- `2026-07-19 13:20:54 +0530` — update mcp tool schema notes
