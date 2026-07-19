@@ -601,3 +601,4 @@
 - `2026-07-19 13:20:54 +0530` — update mcp tool schema notes
 - `2026-07-19 13:51:58 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-07-19 15:06:20 +0530` — tighten validation checks
+- `2026-07-19 16:14:42 +0530` — add benchmark notes
