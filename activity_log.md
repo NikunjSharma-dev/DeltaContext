@@ -604,3 +604,4 @@
 - `2026-07-19 16:14:42 +0530` — add benchmark notes
 - `2026-07-19 16:29:11 +0530` — update mcp tool schema notes
 - `2026-07-19 17:43:15 +0530` — improve error messages
+- `2026-07-19 19:08:00 +0530` — misc updates
