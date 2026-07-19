@@ -603,3 +603,4 @@
 - `2026-07-19 15:06:20 +0530` — tighten validation checks
 - `2026-07-19 16:14:42 +0530` — add benchmark notes
 - `2026-07-19 16:29:11 +0530` — update mcp tool schema notes
+- `2026-07-19 17:43:15 +0530` — improve error messages
