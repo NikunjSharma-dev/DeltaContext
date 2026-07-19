@@ -607,3 +607,4 @@
 - `2026-07-19 19:08:00 +0530` — misc updates
 - `2026-07-19 20:02:56 +0530` — tune bm25 chunk ranking weights
 - `2026-07-19 21:26:41 +0530` — update mcp tool schema notes
+- `2026-07-19 21:37:49 +0530` — simplify config handling
