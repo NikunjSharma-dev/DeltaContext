@@ -599,3 +599,4 @@
 - `2026-07-19 11:24:23 +0530` — wip: parser adjustments
 - `2026-07-19 11:53:06 +0530` — update todo checklist
 - `2026-07-19 13:20:54 +0530` — update mcp tool schema notes
+- `2026-07-19 13:51:58 +0530` — reduce sqlite fts5 reindex overhead
