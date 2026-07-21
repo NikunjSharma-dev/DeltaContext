@@ -609,3 +609,4 @@
 - `2026-07-19 21:26:41 +0530` — update mcp tool schema notes
 - `2026-07-19 21:37:49 +0530` — simplify config handling
 - `2026-07-21 13:12:09 +0530` — refine watchdog debounce interval
+- `2026-07-21 14:20:01 +0530` — refactor helper logic
