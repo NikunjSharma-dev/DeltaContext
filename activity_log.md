@@ -620,3 +620,4 @@
 - `2026-07-24 15:02:14 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-07-24 15:38:21 +0530` — add benchmark notes
 - `2026-07-24 16:40:20 +0530` — update notes
+- `2026-07-24 17:46:59 +0530` — tune bm25 chunk ranking weights
