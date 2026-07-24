@@ -621,3 +621,4 @@
 - `2026-07-24 15:38:21 +0530` — add benchmark notes
 - `2026-07-24 16:40:20 +0530` — update notes
 - `2026-07-24 17:46:59 +0530` — tune bm25 chunk ranking weights
+- `2026-07-24 18:15:54 +0530` — add libcst ast fallback check
