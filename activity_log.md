@@ -618,3 +618,4 @@
 - `2026-07-24 12:46:29 +0530` — refactor helper logic
 - `2026-07-24 14:03:25 +0530` — reorganize module structure
 - `2026-07-24 15:02:14 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-07-24 15:38:21 +0530` — add benchmark notes
