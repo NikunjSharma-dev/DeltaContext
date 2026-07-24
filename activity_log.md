@@ -614,3 +614,4 @@
 - `2026-07-22 19:38:16 +0530` — refactor helper logic
 - `2026-07-22 20:57:59 +0530` — simplify config handling
 - `2026-07-22 21:07:56 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-07-24 11:20:24 +0530` — misc updates
