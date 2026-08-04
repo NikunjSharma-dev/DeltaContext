@@ -623,3 +623,4 @@
 - `2026-07-24 17:46:59 +0530` — tune bm25 chunk ranking weights
 - `2026-07-24 18:15:54 +0530` — add libcst ast fallback check
 - `2026-07-24 19:24:54 +0530` — tighten sandboxed pandas timeout
+- `2026-08-04 13:20:22 +0530` — tighten validation checks
