@@ -626,3 +626,4 @@
 - `2026-08-04 13:20:22 +0530` — tighten validation checks
 - `2026-08-04 14:47:21 +0530` — refine watchdog debounce interval
 - `2026-08-04 15:46:21 +0530` — wip: parser adjustments
+- `2026-08-04 16:42:18 +0530` — polish documentation notes
