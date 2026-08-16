@@ -628,3 +628,4 @@
 - `2026-08-04 15:46:21 +0530` — wip: parser adjustments
 - `2026-08-04 16:42:18 +0530` — polish documentation notes
 - `2026-08-04 17:14:29 +0530` — update mcp tool schema notes
+- `2026-08-16 19:58:36 +0530` — adjust logging output
