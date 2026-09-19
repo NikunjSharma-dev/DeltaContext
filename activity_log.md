@@ -633,3 +633,4 @@
 - `2026-09-18 19:47:59 +0530` — tighten sandboxed pandas timeout
 - `2026-09-19 10:48:57 +0530` — update notes
 - `2026-09-19 11:53:44 +0530` — clean up formatting
+- `2026-09-19 12:11:44 +0530` — polish documentation notes
