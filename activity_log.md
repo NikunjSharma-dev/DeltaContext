@@ -635,3 +635,4 @@
 - `2026-09-19 11:53:44 +0530` — clean up formatting
 - `2026-09-19 12:11:44 +0530` — polish documentation notes
 - `2026-09-19 13:03:16 +0530` — update notes
+- `2026-09-22 12:58:49 +0530` — reduce sqlite fts5 reindex overhead
