@@ -645,3 +645,4 @@
 - `2026-09-23 12:51:02 +0530` — misc updates
 - `2026-09-23 13:11:39 +0530` — tighten validation checks
 - `2026-09-23 13:39:36 +0530` — update mcp tool schema notes
+- `2026-09-23 14:17:45 +0530` — refine watchdog debounce interval
