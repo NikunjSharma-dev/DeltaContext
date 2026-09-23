@@ -642,3 +642,4 @@
 - `2026-09-22 16:36:17 +0530` — update notes
 - `2026-09-22 17:38:27 +0530` — handle xxhash64 delta edge case
 - `2026-09-22 18:42:32 +0530` — tune bm25 chunk ranking weights
+- `2026-09-23 12:51:02 +0530` — misc updates
