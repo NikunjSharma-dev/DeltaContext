@@ -646,3 +646,4 @@
 - `2026-09-23 13:11:39 +0530` — tighten validation checks
 - `2026-09-23 13:39:36 +0530` — update mcp tool schema notes
 - `2026-09-23 14:17:45 +0530` — refine watchdog debounce interval
+- `2026-09-23 15:44:28 +0530` — add libcst ast fallback check
