@@ -650,3 +650,4 @@
 - `2026-09-23 16:15:04 +0530` — fix off-by-one bug
 - `2026-09-24 11:02:02 +0530` — wip: parser adjustments
 - `2026-09-24 12:12:28 +0530` — reorganize module structure
+- `2026-09-24 12:37:34 +0530` — reduce sqlite fts5 reindex overhead
