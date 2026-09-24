@@ -651,3 +651,4 @@
 - `2026-09-24 11:02:02 +0530` — wip: parser adjustments
 - `2026-09-24 12:12:28 +0530` — reorganize module structure
 - `2026-09-24 12:37:34 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-09-24 14:05:45 +0530` — update notes
