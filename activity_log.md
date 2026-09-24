@@ -648,3 +648,4 @@
 - `2026-09-23 14:17:45 +0530` — refine watchdog debounce interval
 - `2026-09-23 15:44:28 +0530` — add libcst ast fallback check
 - `2026-09-23 16:15:04 +0530` — fix off-by-one bug
+- `2026-09-24 11:02:02 +0530` — wip: parser adjustments
