@@ -653,3 +653,4 @@
 - `2026-09-24 12:37:34 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-09-24 14:05:45 +0530` — update notes
 - `2026-09-24 15:02:21 +0530` — clean up formatting
+- `2026-09-24 15:58:22 +0530` — add benchmark notes
