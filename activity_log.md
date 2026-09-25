@@ -659,3 +659,4 @@
 - `2026-09-25 12:11:12 +0530` — tighten validation checks
 - `2026-09-25 12:40:10 +0530` — clean up formatting
 - `2026-09-25 13:19:55 +0530` — update todo checklist
+- `2026-09-25 13:35:30 +0530` — refactor helper logic
