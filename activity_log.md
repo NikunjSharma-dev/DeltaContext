@@ -656,3 +656,4 @@
 - `2026-09-24 15:58:22 +0530` — add benchmark notes
 - `2026-09-24 17:17:54 +0530` — fix off-by-one bug
 - `2026-09-25 11:00:15 +0530` — tighten sandboxed pandas timeout
+- `2026-09-25 12:11:12 +0530` — tighten validation checks
