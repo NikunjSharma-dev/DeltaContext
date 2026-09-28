@@ -665,3 +665,4 @@
 - `2026-09-28 16:24:27 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-09-28 16:50:43 +0530` — update mcp tool schema notes
 - `2026-09-28 17:59:02 +0530` — tighten validation checks
+- `2026-09-28 20:20:42 +0530` — add libcst ast fallback check
