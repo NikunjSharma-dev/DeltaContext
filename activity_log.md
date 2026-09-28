@@ -666,3 +666,4 @@
 - `2026-09-28 16:50:43 +0530` — update mcp tool schema notes
 - `2026-09-28 17:59:02 +0530` — tighten validation checks
 - `2026-09-28 20:20:42 +0530` — add libcst ast fallback check
+- `2026-09-28 20:49:54 +0530` — simplify config handling
