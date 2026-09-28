@@ -663,3 +663,4 @@
 - `2026-09-28 14:26:19 +0530` — handle xxhash64 delta edge case
 - `2026-09-28 15:12:12 +0530` — refine watchdog debounce interval
 - `2026-09-28 16:24:27 +0530` — reduce sqlite fts5 reindex overhead
+- `2026-09-28 16:50:43 +0530` — update mcp tool schema notes
