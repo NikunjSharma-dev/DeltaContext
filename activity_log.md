@@ -675,3 +675,4 @@
 - `2026-10-01 18:26:28 +0530` — add libcst ast fallback check
 - `2026-10-01 18:33:08 +0530` — wip: parser adjustments
 - `2026-10-01 18:55:22 +0530` — refine watchdog debounce interval
+- `2026-10-01 19:10:24 +0530` — update mcp tool schema notes
