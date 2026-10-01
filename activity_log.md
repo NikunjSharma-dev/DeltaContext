@@ -669,3 +669,4 @@
 - `2026-09-28 20:49:54 +0530` — simplify config handling
 - `2026-09-28 21:42:51 +0530` — misc updates
 - `2026-10-01 16:50:55 +0530` — add libcst ast fallback check
+- `2026-10-01 17:33:14 +0530` — tune bm25 chunk ranking weights
