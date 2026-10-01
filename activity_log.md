@@ -672,3 +672,4 @@
 - `2026-10-01 17:33:14 +0530` — tune bm25 chunk ranking weights
 - `2026-10-01 17:41:12 +0530` — update mcp tool schema notes
 - `2026-10-01 18:08:13 +0530` — tighten validation checks
+- `2026-10-01 18:26:28 +0530` — add libcst ast fallback check
