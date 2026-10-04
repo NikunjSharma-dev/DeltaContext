@@ -679,3 +679,4 @@
 - `2026-10-01 20:59:27 +0530` — fix edge case
 - `2026-10-04 12:16:09 +0530` — reorganize module structure
 - `2026-10-04 13:46:21 +0530` — update mcp tool schema notes
+- `2026-10-04 15:12:27 +0530` — tune bm25 chunk ranking weights
