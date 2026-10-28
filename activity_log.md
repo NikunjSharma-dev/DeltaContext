@@ -684,3 +684,4 @@
 - `2026-10-22 21:14:00 +0530` — improve error messages
 - `2026-10-28 14:57:20 +0530` — minor cleanup
 - `2026-10-28 15:16:29 +0530` — improve error messages
+- `2026-10-28 16:44:28 +0530` — tighten sandboxed pandas timeout
