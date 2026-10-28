@@ -686,3 +686,4 @@
 - `2026-10-28 15:16:29 +0530` — improve error messages
 - `2026-10-28 16:44:28 +0530` — tighten sandboxed pandas timeout
 - `2026-10-28 17:55:09 +0530` — simplify config handling
+- `2026-10-28 18:18:12 +0530` — reorganize module structure
