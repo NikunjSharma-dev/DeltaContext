@@ -696,3 +696,4 @@
 - `2026-11-08 14:36:35 +0530` — polish documentation notes
 - `2026-11-08 15:32:31 +0530` — minor cleanup
 - `2026-11-08 16:29:50 +0530` — wip: parser adjustments
+- `2026-11-08 17:23:54 +0530` — refactor helper logic
