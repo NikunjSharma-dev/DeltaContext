@@ -690,3 +690,4 @@
 - `2026-10-28 18:52:00 +0530` — handle xxhash64 delta edge case
 - `2026-11-01 10:43:35 +0530` — update notes
 - `2026-11-01 11:01:17 +0530` — misc updates
+- `2026-11-08 11:22:18 +0530` — refactor helper logic
