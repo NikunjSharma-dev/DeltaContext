@@ -701,3 +701,4 @@
 - `2026-11-08 18:08:39 +0530` — update notes
 - `2026-11-15 15:04:05 +0530` — wip: parser adjustments
 - `2026-11-15 15:16:55 +0530` — tune bm25 chunk ranking weights
+- `2026-11-20 18:42:13 +0530` — update notes
