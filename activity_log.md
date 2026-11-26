@@ -712,3 +712,4 @@
 - `2026-11-26 16:28:16 +0530` — tighten validation checks
 - `2026-11-26 17:11:33 +0530` — refine watchdog debounce interval
 - `2026-11-26 17:53:24 +0530` — wip: parser adjustments
+- `2026-11-26 18:30:21 +0530` — minor cleanup
