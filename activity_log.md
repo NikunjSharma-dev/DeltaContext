@@ -709,3 +709,4 @@
 - `2026-11-26 13:17:52 +0530` — reduce sqlite fts5 reindex overhead
 - `2026-11-26 14:26:59 +0530` — wip: parser adjustments
 - `2026-11-26 14:59:02 +0530` — update notes
+- `2026-11-26 16:28:16 +0530` — tighten validation checks
